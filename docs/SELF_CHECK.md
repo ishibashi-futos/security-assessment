@@ -48,8 +48,8 @@
 4. state.json 例示値（is_ai_agent / business_impact）が phase0・ARCHITECTURE・USAGE 間で不一致 → B1 / null に統一
 5. Tier 1 × C4 の到達不能な条件表記（上書きルールで C4 は必ず Tier 2 以上） → 表記を整理
 6. phase3 Step 7 のレポート構成リストの番号欠番（1→3） → 1〜6 に振り直し
-7. README / ARCHITECTURE のツリールート表記（リポジトリ名 `security-assesment` とプラグイン名の綴り混在） → 実リポジトリ名に合わせ注記を追加
-8. README から docs/SELF_CHECK.md へのリンク切れ → 本ファイルの作成で解消
+
+7. README から docs/SELF_CHECK.md へのリンク切れ → 本ファイルの作成で解消
 
 ## 4. ナレッジ品質チェック — PASS
 

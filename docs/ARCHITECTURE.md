@@ -5,7 +5,7 @@
 ## 構成要素の全体像
 
 ```txt
-security-assesment/                          # リポジトリルート = マーケットプレイス(GitHub リポジトリ名)
+security-assessment/                          # リポジトリルート = マーケットプレイス(GitHub リポジトリ名)
 ├── .claude-plugin/
 │   └── marketplace.json                     # マーケットプレイスカタログ
 ├── docs/                                    # プラグイン開発側のドキュメント（本書など）

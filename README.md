@@ -7,7 +7,7 @@
 Claude Code のセッション内で:
 
 ```text
-/plugin marketplace add ishibashi-futos/security-assesment
+/plugin marketplace add ishibashi-futos/security-assessment
 /plugin install security-assessment@security-assessment
 ```
 
@@ -30,7 +30,7 @@ Claude Code のセッション内で:
 ## リポジトリ構成
 
 ```txt
-security-assesment/                      # リポジトリルート(GitHub リポジトリ名。プラグイン名は security-assessment)
+security-assessment/                      # リポジトリルート(GitHub リポジトリ名。プラグイン名は security-assessment)
 ├── .claude-plugin/
 │   └── marketplace.json                 # マーケットプレイスのカタログ定義(必須)
 ├── docs/                                # インストール・使い方・設計ドキュメント

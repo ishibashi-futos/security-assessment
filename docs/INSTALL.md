@@ -12,12 +12,12 @@
 Claude Code の対話セッション内で実行する:
 
 ```text
-/plugin marketplace add ishibashi-futos/security-assesment
+/plugin marketplace add ishibashi-futos/security-assessment
 /plugin install security-assessment@security-assessment
 ```
 
 - 1行目がこのリポジトリをマーケットプレイスとして登録し、2行目がプラグインをインストールする（`<プラグイン名>@<マーケットプレイス名>` の形式。本リポジトリはどちらも `security-assessment`）
-- 特定ブランチ・タグを使う場合は `ishibashi-futos/security-assesment@<ref>` を指定する
+- 特定ブランチ・タグを使う場合は `ishibashi-futos/security-assessment@<ref>` を指定する
 
 ## 方法2: ローカルディレクトリから追加する
 
@@ -31,7 +31,7 @@ Claude Code の対話セッション内で実行する:
 リポジトリ外から追加する場合はパスを指定する:
 
 ```text
-/plugin marketplace add /path/to/security-assesment
+/plugin marketplace add /path/to/security-assessment
 ```
 
 非対話 CLI から追加する場合は、パスを `./` 始まりまたは絶対パスで指定する（`claude plugin marketplace add .` はエラーになる。`./` なら可）:
