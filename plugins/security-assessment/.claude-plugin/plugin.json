@@ -1,0 +1,19 @@
+{
+  "name": "security-assessment",
+  "displayName": "Security Assessment（セキュリティ審査）",
+  "version": "0.1.0",
+  "description": "新しい SaaS や AI エージェントツールを組織に導入する際のセキュリティ審査を実行したいときに使うプラグイン。Tier 判定（Phase 0）から要件整理・脅威分析・リスク評価・対策立案・承認と継続評価（Phase 4）までを、NIST SP 800-30 / OWASP GenAI カタログ準拠のワークフロースキルとして段階的に実行し、docs/security-review/ に審査ドキュメントを生成する。",
+  "author": {
+    "name": "ishibashi-futos"
+  },
+  "homepage": "https://github.com/ishibashi-futos/security-assesment",
+  "repository": "https://github.com/ishibashi-futos/security-assesment",
+  "keywords": [
+    "security",
+    "risk-assessment",
+    "saas",
+    "ai-agent",
+    "owasp",
+    "nist"
+  ]
+}

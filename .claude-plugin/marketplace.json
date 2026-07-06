@@ -1,0 +1,29 @@
+{
+  "name": "security-assessment",
+  "owner": {
+    "name": "ishibashi-futos"
+  },
+  "description": "SaaS・AI エージェントツールの導入時セキュリティ審査を支援するプラグインのマーケットプレイス",
+  "plugins": [
+    {
+      "name": "security-assessment",
+      "source": "./plugins/security-assessment",
+      "description": "新しい SaaS や AI エージェントツールを組織に導入する際のセキュリティ審査（Tier 判定→要件整理→脅威分析→対策立案→承認・継続評価）を、NIST SP 800-30 / OWASP GenAI 準拠のワークフローとして実行したいときに使うプラグイン",
+      "version": "0.1.0",
+      "author": {
+        "name": "ishibashi-futos"
+      },
+      "homepage": "https://github.com/ishibashi-futos/security-assesment",
+      "repository": "https://github.com/ishibashi-futos/security-assesment",
+      "keywords": [
+        "security",
+        "risk-assessment",
+        "saas",
+        "ai-agent",
+        "owasp",
+        "nist"
+      ],
+      "category": "security"
+    }
+  ]
+}
